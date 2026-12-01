@@ -1,0 +1,41 @@
+=== Passed Students (Marks >= 50) ===
+ID: 101 | Name: Aarav Sharma    | Marks:  92 | Grade: A+
+ID: 102 | Name: Bhavya Nair     | Marks:  78 | Grade: B
+ID: 104 | Name: Divya Iyer      | Marks:  86 | Grade: A
+ID: 105 | Name: Eshan Verma     | Marks:  50 | Grade: D
+ID: 106 | Name: Farah Khan      | Marks:  64 | Grade: C
+ID: 108 | Name: Harini Menon    | Marks:  95 | Grade: A+
+ID: 109 | Name: Ishaan Gupta    | Marks:  55 | Grade: D
+ID: 110 | Name: Jhanvi Reddy    | Marks:  71 | Grade: B
+ID: 112 | Name: Lavanya Joshi   | Marks:  83 | Grade: A
+
+=== Safe Student Search (Optional) ===
+Search ID 104 -> Found: ID: 104 | Name: Divya Iyer      | Marks:  86 | Grade: A
+Search ID 999 -> No student found with ID 999
+
+============================================================
+                STUDENT PERFORMANCE REPORT
+============================================================
+Total Students   : 12
+Passed (>= 50)   : 9
+Failed (<  50)   : 3
+Pass Percentage  : 75.00%
+Highest Mark     : 95  (Top Scorer: Harini Menon (95))
+Average Mark     : 67.17
+------------------------------------------------------------
+ID    Name             Marks    Grade   Status
+------------------------------------------------------------
+  101   Aarav Sharma        92     A+     PASS
+  102   Bhavya Nair         78     B      PASS
+  103   Chirag Patel        45     F      FAIL
+  104   Divya Iyer          86     A      PASS
+  105   Eshan Verma         50     D      PASS
+  106   Farah Khan          64     C      PASS
+  107   Gautam Rao          38     F      FAIL
+  108   Harini Menon        95     A+     PASS
+  109   Ishaan Gupta        55     D      PASS
+  110   Jhanvi Reddy        71     B      PASS
+  111   Kiran Das           49     F      FAIL
+  112   Lavanya Joshi       83     A      PASS
+============================================================
+

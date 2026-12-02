@@ -1,24 +1,21 @@
-# Assignment 1 — Modern Java (8–21)
+# Assignment 1 — Student Filtering & Functional Interfaces
 
-A Modern Java console application demonstrating `record`, `Predicate`, `Function`, `Consumer`, Stream API pipelines, `Optional`, `switch` expressions, and Text Blocks.
+A Java console application demonstrating the `Student` record, storing a collection of students, and processing them with `Predicate`, `Function`, and `Consumer`.
 
 ## Requirements Covered
 
 1. **`Student` Record & Collection**: Immutable `record Student(int id, String name, int marks)` with validation, storing 12 students in `List.of(...)`.
-2. **Functional Interfaces**:
-   - `Predicate<Student>` (`hasPassed`) filters students scoring `>= 50`.
-   - `Function<Student, String>` (`toDisplayString`) converts each `Student` to a formatted string.
-   - `Consumer<String>` (`printResult`) prints the output.
-3. **Stream Pipelines**: Calculates total passed students (`filter` + `count`), highest mark (`mapToInt` + `max`), and average mark (`mapToInt` + `average`).
-4. **Safe Search with `Optional`**: `findStudentById` returns `Optional<Student>`, demonstrated with both a matching ID (`104`) and a missing ID (`999`).
-5. **Text-Block Report & `switch` Expression**: Maps marks to letter grades (`A+` through `F`) using an arrow `switch` expression and renders a structured summary report using a Java Text Block.
+2. **Functional Interfaces (`java.util.function`)**:
+   - `Predicate<Student>` (`hasPassed`) filters students who scored `50` or above.
+   - `Function<Student, String>` (`toDisplayString`) converts each `Student` into a formatted display string.
+   - `Consumer<String>` (`printResult`) prints each formatted result.
 
 ## Files
 
 - [Student.java](src/com/hcl/assignment1/Student.java) — `Student` record with validation
-- [StudentAnalyticsApp.java](src/com/hcl/assignment1/StudentAnalyticsApp.java) — main application, streams, `Optional`, `switch` expression, and text-block report
+- [StudentAnalyticsApp.java](src/com/hcl/assignment1/StudentAnalyticsApp.java) — collection setup and `Predicate` / `Function` / `Consumer` pipeline
 - [sample-output.txt](sample-output.txt) — captured program output
-- [EXPLANATION.md](EXPLANATION.md) — one-page explanation of the functional interfaces and stream operations
+- [EXPLANATION.md](EXPLANATION.md) — concise explanation of the record, collection, and functional interfaces used
 
 ## How to Compile and Run
 

@@ -1,0 +1,46 @@
+# Compiled Java files
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+
+# Maven build directories & release plugin artifacts
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Logs & JVM crash dumps
+*.log
+hs_err_pid*
+replay_pid*
+
+# IDE & editor metadata
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+
+# Local environment & secrets
+.env
+.env.*
+*.local
+
+# OS generated files
+.DS_Store
+Thumbs.db

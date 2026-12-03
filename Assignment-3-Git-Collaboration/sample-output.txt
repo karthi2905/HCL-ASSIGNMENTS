@@ -1,0 +1,113 @@
+=== Task 1: Create Git Repository & Initial README ===
+Initialized empty Git repository in <TEMP>/hcl-assignment3-git-collab/student-record-app/.git/
+[main (root-commit) 81599e7] Initialize student record application with README
+ 4 files changed, 80 insertions(+)
+ create mode 100644 README.md
+ create mode 100644 pom.xml
+ create mode 100644 src/main/java/com/hcl/studentapp/Student.java
+ create mode 100644 src/main/java/com/hcl/studentapp/StudentRecordApp.java
+
+=== Task 4: Prepare Java/Maven .gitignore & Verify Ignored Files ===
+git status --short (target/, .idea/, *.log are ignored):
+?? .gitignore
+[main 0517f1f] Add Java/Maven .gitignore
+ 1 file changed, 46 insertions(+)
+ create mode 100644 .gitignore
+
+=== Task 2: Feature Branch, Implementation, Commit & Merge ===
+Switched to a new branch 'feature/honors-filter'
+[feature/honors-filter 90dcf57] Add honors roster filter and ID lookup feature
+ 1 file changed, 17 insertions(+)
+Switched to branch 'main'
+Merge made by the 'ort' strategy.
+ src/main/java/com/hcl/studentapp/StudentRecordApp.java | 17 +++++++++++++++++
+ 1 file changed, 17 insertions(+)
+
+=== Task 3: Deliberate Merge Conflict & Resolution ===
+Switched to a new branch 'branch-alpha'
+[branch-alpha e447c7b] Update banner to Release Edition on branch-alpha
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Switched to branch 'main'
+Switched to a new branch 'branch-beta'
+[branch-beta 2b59c4f] Update banner to Honors Edition on branch-beta
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Switched to branch 'main'
+Merge made by the 'ort' strategy.
+ src/main/java/com/hcl/studentapp/StudentRecordApp.java | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Merging branch-beta into main (expecting conflict on APP_BANNER):
+Auto-merging src/main/java/com/hcl/studentapp/StudentRecordApp.java
+CONFLICT (content): Merge conflict in src/main/java/com/hcl/studentapp/StudentRecordApp.java
+Automatic merge failed; fix conflicts and then commit the result.
+
+Conflict markers in StudentRecordApp.java:
+
+public class StudentRecordApp {
+
+<<<<<<< HEAD
+    private static final String APP_BANNER = "=== Student Record Application (v1.1 - Release Edition) ===";
+=======
+    private static final String APP_BANNER = "=== Student Record Application (v1.1 - Honors Edition) ===";
+>>>>>>> branch-beta
+    private static final int HONORS_THRESHOLD = 80;
+
+    public static void main(String[] args) {
+
+Resolving conflict to unified banner...
+[main 9c82b6d] Resolve merge conflict between branch-alpha and branch-beta
+
+=== Task 5: Connect Remote, Push & Pull Operations ===
+origin	<TEMP>\hcl-assignment3-git-collab\origin-remote.git (fetch)
+origin	<TEMP>\hcl-assignment3-git-collab\origin-remote.git (push)
+branch 'main' set up to track 'origin/main'.
+To <TEMP>\hcl-assignment3-git-collab\origin-remote.git
+ * [new branch]      main -> main
+Cloning into '<TEMP>\hcl-assignment3-git-collab\collaborator-clone'...
+done.
+[main 7c7b2bf] Add Features, Build & Contributing guide to README
+ 1 file changed, 18 insertions(+)
+To <TEMP>\hcl-assignment3-git-collab\origin-remote.git
+   9c82b6d..7c7b2bf  main -> main
+Pulling teammate's remote changes into local main:
+From <TEMP>\hcl-assignment3-git-collab\origin-remote
+ * branch            main       -> FETCH_HEAD
+   9c82b6d..7c7b2bf  main       -> origin/main
+Updating 9c82b6d..7c7b2bf
+Fast-forward
+ README.md | 18 ++++++++++++++++++
+ 1 file changed, 18 insertions(+)
+
+=== Verification: Compile & Run Resolved Student Record App ===
+=== Student Record Application (v1.1 - Release & Honors Edition) ===
+Total Enrolled Students: 5
+  ID: 101 | Aarav Sharma   | CSE  | Marks: 92
+  ID: 102 | Bhavya Nair    | ECE  | Marks: 78
+  ID: 103 | Chirag Patel   | IT   | Marks: 85
+  ID: 104 | Divya Iyer     | CSE  | Marks: 90
+  ID: 105 | Eshan Verma    | MECH | Marks: 64
+
+--- Honors Roster (Marks >= 80) ---
+  * Aarav Sharma (CSE) - 92
+  * Chirag Patel (IT) - 85
+  * Divya Iyer (CSE) - 90
+
+--- Student Lookup (ID 103) ---
+Student[id=103, name=Chirag Patel, department=IT, marks=85]
+
+=== Commit History (git log --oneline --graph --decorate --all) ===
+* 7c7b2bf (HEAD -> main, origin/main) Add Features, Build & Contributing guide to README
+*   9c82b6d Resolve merge conflict between branch-alpha and branch-beta
+|\  
+| * 2b59c4f (branch-beta) Update banner to Honors Edition on branch-beta
+* |   15907cf Merge branch-alpha into main
+|\ \  
+| |/  
+|/|   
+| * e447c7b (branch-alpha) Update banner to Release Edition on branch-alpha
+|/  
+*   ed10e5f Merge feature/honors-filter into main
+|\  
+| * 90dcf57 (feature/honors-filter) Add honors roster filter and ID lookup feature
+|/  
+* 0517f1f Add Java/Maven .gitignore
+* 81599e7 Initialize student record application with README

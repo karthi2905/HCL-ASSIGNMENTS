@@ -1,0 +1,100 @@
+====================================================================================
+  ASSIGNMENT 5: SQL AND DATABASE (H2 Test Database Execution)
+====================================================================================
+
+--- 3a. SELECT with WHERE + IN ('CSE', 'IT') ---
+  STUDENT_ID | FULL_NAME    | DEPARTMENT | GPA 
+  -----------+--------------+------------+-----
+  108        | Harini Menon | CSE        | 9.60
+  104        | Divya Iyer   | CSE        | 9.45
+  101        | Aarav Sharma | CSE        | 9.15
+  110        | Jhanvi Reddy | CSE        | 8.90
+  106        | Farah Khan   | IT         | 8.75
+  103        | Chirag Patel | IT         | 7.85
+  109        | Ishaan Gupta | IT         | 7.50
+(7 row(s))
+
+--- 3b. SELECT with WHERE + BETWEEN (gpa 8.00 AND 9.20) ---
+  STUDENT_ID | FULL_NAME     | DEPARTMENT | GPA 
+  -----------+---------------+------------+-----
+  101        | Aarav Sharma  | CSE        | 9.15
+  110        | Jhanvi Reddy  | CSE        | 8.90
+  106        | Farah Khan    | IT         | 8.75
+  102        | Bhavya Nair   | ECE        | 8.40
+  112        | Lavanya Joshi | ECE        | 8.20
+(5 row(s))
+
+--- 3c. SELECT with WHERE + LIKE (full_name LIKE 'A%' OR '%an%') ---
+  STUDENT_ID | FULL_NAME     | EMAIL                
+  -----------+---------------+----------------------
+  101        | Aarav Sharma  | aarav.sharma@hcl.edu 
+  105        | Eshan Verma   | eshan.verma@hcl.edu  
+  106        | Farah Khan    | farah.khan@hcl.edu   
+  109        | Ishaan Gupta  | ishaan.gupta@hcl.edu 
+  110        | Jhanvi Reddy  | jhanvi.reddy@hcl.edu 
+  111        | Kiran Das     | kiran.das@hcl.edu    
+  112        | Lavanya Joshi | lavanya.joshi@hcl.edu
+(7 row(s))
+
+--- 4a. INNER JOIN (Student + Enrollment + Course) ---
+  STUDENT_ID | FULL_NAME     | COURSE_ID | COURSE_TITLE              | SCORE
+  -----------+---------------+-----------+---------------------------+------
+  101        | Aarav Sharma  | CS301     | Database Systems          | 92.00
+  101        | Aarav Sharma  | CS302     | Modern Java Programming   | 94.50
+  102        | Bhavya Nair   | CS301     | Database Systems          | 79.00
+  102        | Bhavya Nair   | EC201     | Digital Signal Processing | 84.00
+  103        | Chirag Patel  | CS302     | Modern Java Programming   | 81.00
+  103        | Chirag Patel  | IT204     | Web Engineering           | 76.50
+  104        | Divya Iyer    | CS301     | Database Systems          | 95.00
+  104        | Divya Iyer    | CS302     | Modern Java Programming   | 91.00
+  105        | Eshan Verma   | ME105     | Thermodynamics            | 68.00
+  106        | Farah Khan    | IT204     | Web Engineering           | 88.00
+  107        | Gautam Rao    | EC201     | Digital Signal Processing | 71.00
+  108        | Harini Menon  | CS301     | Database Systems          | 97.00
+  108        | Harini Menon  | CS302     | Modern Java Programming   | 93.00
+  109        | Ishaan Gupta  | IT204     | Web Engineering           | 74.00
+  110        | Jhanvi Reddy  | CS302     | Modern Java Programming   | 89.00
+  112        | Lavanya Joshi | EC201     | Digital Signal Processing | 83.00
+(16 row(s))
+
+--- 4b. LEFT JOIN (All Students including Unenrolled) ---
+  STUDENT_ID | FULL_NAME     | DEPARTMENT | COURSE_ID | COURSE_TITLE              | SCORE
+  -----------+---------------+------------+-----------+---------------------------+------
+  101        | Aarav Sharma  | CSE        | CS301     | Database Systems          | 92.00
+  101        | Aarav Sharma  | CSE        | CS302     | Modern Java Programming   | 94.50
+  102        | Bhavya Nair   | ECE        | CS301     | Database Systems          | 79.00
+  102        | Bhavya Nair   | ECE        | EC201     | Digital Signal Processing | 84.00
+  103        | Chirag Patel  | IT         | CS302     | Modern Java Programming   | 81.00
+  103        | Chirag Patel  | IT         | IT204     | Web Engineering           | 76.50
+  104        | Divya Iyer    | CSE        | CS301     | Database Systems          | 95.00
+  104        | Divya Iyer    | CSE        | CS302     | Modern Java Programming   | 91.00
+  105        | Eshan Verma   | MECH       | ME105     | Thermodynamics            | 68.00
+  106        | Farah Khan    | IT         | IT204     | Web Engineering           | 88.00
+  107        | Gautam Rao    | ECE        | EC201     | Digital Signal Processing | 71.00
+  108        | Harini Menon  | CSE        | CS301     | Database Systems          | 97.00
+  108        | Harini Menon  | CSE        | CS302     | Modern Java Programming   | 93.00
+  109        | Ishaan Gupta  | IT         | IT204     | Web Engineering           | 74.00
+  110        | Jhanvi Reddy  | CSE        | CS302     | Modern Java Programming   | 89.00
+  111        | Kiran Das     | MECH       | NULL      | NULL                      | NULL 
+  112        | Lavanya Joshi | ECE        | EC201     | Digital Signal Processing | 83.00
+(17 row(s))
+
+--- 5.  Course-wise Report (GROUP BY, HAVING, COUNT, AVG) ---
+  COURSE_ID | COURSE_TITLE            | ENROLLED_COUNT | AVG_SCORE
+  ----------+-------------------------+----------------+----------
+  CS301     | Database Systems        | 4              | 90.75    
+  CS302     | Modern Java Programming | 5              | 89.70    
+(2 row(s))
+
+--- 6a. After COMMIT (Student 111 enrolled in CS410 & GPA updated to 7.35) ---
+  STUDENT_ID | FULL_NAME | GPA  | COURSE_ID | SCORE
+  -----------+-----------+------+-----------+------
+  111        | Kiran Das | 7.35 | CS410     | 85.00
+(1 row(s))
+
+--- 6b. After ROLLBACK (Student 101 GPA=9.15 & Enrollment 1 intact) ---
+  STUDENT_ID | FULL_NAME    | GPA  | ENROLLMENT_ID | COURSE_ID
+  -----------+--------------+------+---------------+----------
+  101        | Aarav Sharma | 9.15 | 1             | CS301    
+  101        | Aarav Sharma | 9.15 | 2             | CS302    
+(2 row(s))

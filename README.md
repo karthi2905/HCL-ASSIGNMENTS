@@ -10,3 +10,4 @@ Repository containing assignments completed as part of HCL Training.
 | 2 | Modern Java (8–21): Stream Pipelines, `Optional`, `switch` Expressions & Text Blocks | [Assignment-2-Modern-Java](./Assignment-2-Modern-Java) |
 | 3 | Git Fundamentals and Collaboration: Branching, Merging, Conflict Resolution, `.gitignore`, Push & Pull | [Assignment-3-Git-Collaboration](./Assignment-3-Git-Collaboration) |
 | 4 | Maven, IDE, and Debugging: Standard Maven Project, Gson Dependency, Lifecycle Phases, Breakpoints & Stack Trace Analysis | [Assignment-4-Maven-Debugging](./Assignment-4-Maven-Debugging) |
+| 5 | SQL and Database: `Student`/`Course`/`Enrollment` Schema, `WHERE`/`IN`/`BETWEEN`/`LIKE`, `INNER`/`LEFT JOIN`, `GROUP BY`/`HAVING` & `COMMIT`/`ROLLBACK` | [Assignment-5-SQL-Database](./Assignment-5-SQL-Database) |

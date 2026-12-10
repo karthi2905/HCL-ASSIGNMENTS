@@ -1,0 +1,82 @@
+=== Maven Integration Tests (mvn test) ===
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0 - BUILD SUCCESS
+
+=== 1. GET /api/v1/students (Status: 200) ===
+  ID=1 | Aarav Sharma | aarav.sharma@hcl.edu | CSE | Marks=92 | GPA=9.15
+  ID=2 | Bhavya Nair | bhavya.nair@hcl.edu | ECE | Marks=84 | GPA=8.4
+  ID=3 | Chirag Patel | chirag.patel@hcl.edu | IT | Marks=78 | GPA=7.85
+  ID=4 | Divya Iyer | divya.iyer@hcl.edu | CSE | Marks=95 | GPA=9.45
+  ID=5 | Eshan Verma | eshan.verma@hcl.edu | MECH | Marks=71 | GPA=7.1
+
+=== 2. POST /api/v1/students (Status: 201) ===
+  {
+      "id":  6,
+      "name":  "Farah Khan",
+      "email":  "farah.khan@hcl.edu",
+      "department":  "IT",
+      "marks":  88,
+      "gpa":  8.75,
+      "active":  true,
+      "createdAt":  "2026-12-10T04:13:42.254030Z",
+      "updatedAt":  "2026-12-10T04:13:42.254030Z"
+  }
+
+=== 3. PUT /api/v1/students/6 (Status: 200) ===
+  {
+      "id":  6,
+      "name":  "Farah R. Khan",
+      "email":  "farah.khan@hcl.edu",
+      "department":  "CSE",
+      "marks":  91,
+      "gpa":  9.05,
+      "active":  true,
+      "createdAt":  "2026-12-10T04:13:42.254030Z",
+      "updatedAt":  "2026-12-10T04:13:42.254030Z"
+  }
+
+=== 4. PATCH /api/v1/students/6 (Status: 200) ===
+  {
+      "id":  6,
+      "name":  "Farah R. Khan",
+      "email":  "farah.khan@hcl.edu",
+      "department":  "CSE",
+      "marks":  96,
+      "gpa":  9.55,
+      "active":  true,
+      "createdAt":  "2026-12-10T04:13:42.254030Z",
+      "updatedAt":  "2026-12-10T04:13:42.378751Z"
+  }
+
+=== 5. POST Invalid Payload -> 400 Bad Request (@ControllerAdvice) ===
+  {
+      "timestamp":  "2026-12-10T04:13:42.511651100Z",
+      "status":  400,
+      "error":  "Bad Request",
+      "message":  "Validation failed for one or more fields",
+      "path":  "/api/v1/students",
+      "fieldErrors":  {
+                          "gpa":  "GPA cannot exceed 10.0",
+                          "department":  "Department must be between 2 and 50 characters",
+                          "email":  "Email must be a valid email address",
+                          "marks":  "Marks cannot exceed 100",
+                          "name":  "Name is required"
+                      }
+  }
+
+=== 6. DELETE /api/v1/students/6 (Status: 204 No Content) ===
+GET deleted ID -> 404 Not Found (@ControllerAdvice):
+  {
+      "timestamp":  "2026-12-10T04:13:42.587673Z",
+      "status":  404,
+      "error":  "Not Found",
+      "message":  "Student not found with ID: 6",
+      "path":  "/api/v1/students/6",
+      "fieldErrors":  {
+  
+                      }
+  }
+
+=== 7. OpenAPI Spec GET /v3/api-docs (Status: 200) ===
+  OpenAPI : 3.0.1 | Title: Student Record REST API v1.0.0
+  Paths   : /api/v1/students/{id}, /api/v1/students
+  Schemas : UpdateStudentRequest, ApiErrorResponse, StudentResponse, CreateStudentRequest, PatchStudentRequest

@@ -1,0 +1,13 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+Assignment 7 :: Backend Testing and Code Quality,com.hcl.assignment7.controller,StudentController,0,62,0,0,0,16,0,7,0,7
+Assignment 7 :: Backend Testing and Code Quality,com.hcl.assignment7.dto,CreateStudentRequest,0,15,0,0,0,1,0,1,0,1
+Assignment 7 :: Backend Testing and Code Quality,com.hcl.assignment7.dto,StudentResponse,0,37,0,0,0,8,0,2,0,2
+Assignment 7 :: Backend Testing and Code Quality,com.hcl.assignment7.dto,UpdateMarksRequest,0,6,0,0,0,1,0,1,0,1
+Assignment 7 :: Backend Testing and Code Quality,com.hcl.assignment7.entity,Student,12,54,0,0,6,22,3,11,3,11
+Assignment 7 :: Backend Testing and Code Quality,com.hcl.assignment7.exception,StudentNotFoundException,0,5,0,0,0,2,0,1,0,1
+Assignment 7 :: Backend Testing and Code Quality,com.hcl.assignment7.exception,DuplicateEmailException,0,5,0,0,0,2,0,1,0,1
+Assignment 7 :: Backend Testing and Code Quality,com.hcl.assignment7.exception,GlobalExceptionHandler,0,87,0,0,0,24,0,6,0,6
+Assignment 7 :: Backend Testing and Code Quality,com.hcl.assignment7.service,GradeCalculator,0,166,1,43,0,41,1,26,0,5
+Assignment 7 :: Backend Testing and Code Quality,com.hcl.assignment7.service,GradeCalculator.GradeEvaluation,0,18,0,0,0,1,0,1,0,1
+Assignment 7 :: Backend Testing and Code Quality,com.hcl.assignment7.service,StudentService,5,141,0,8,0,34,1,11,1,7
+Assignment 7 :: Backend Testing and Code Quality,com.hcl.assignment7,BackendTestingQualityApplication,253,10,2,0,50,3,4,2,3,2

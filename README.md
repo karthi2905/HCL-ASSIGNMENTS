@@ -12,3 +12,4 @@ Repository containing assignments completed as part of HCL Training.
 | 4 | Maven, IDE, and Debugging: Standard Maven Project, Gson Dependency, Lifecycle Phases, Breakpoints & Stack Trace Analysis | [Assignment-4-Maven-Debugging](./Assignment-4-Maven-Debugging) |
 | 5 | SQL and Database: `Student`/`Course`/`Enrollment` Schema, `WHERE`/`IN`/`BETWEEN`/`LIKE`, `INNER`/`LEFT JOIN`, `GROUP BY`/`HAVING` & `COMMIT`/`ROLLBACK` | [Assignment-5-SQL-Database](./Assignment-5-SQL-Database) |
 | 6 | Spring Core, Spring Boot & REST: Layered Student API (`GET`/`POST`/`PUT`/`PATCH`/`DELETE`), `@Valid`, `@ControllerAdvice` & OpenAPI | [Assignment-6-Spring-Boot-REST](./Assignment-6-Spring-Boot-REST) |
+| 7 | Backend Testing & Code Quality: JUnit 5 Boundary Parameterized Tests, Mockito, MockMvc, JaCoCo Coverage & PMD/SpotBugs Scan | [Assignment-7-Backend-Testing-Quality](./Assignment-7-Backend-Testing-Quality) |

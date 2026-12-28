@@ -13,3 +13,4 @@ Repository containing assignments completed as part of HCL Training.
 | 5 | SQL and Database: `Student`/`Course`/`Enrollment` Schema, `WHERE`/`IN`/`BETWEEN`/`LIKE`, `INNER`/`LEFT JOIN`, `GROUP BY`/`HAVING` & `COMMIT`/`ROLLBACK` | [Assignment-5-SQL-Database](./Assignment-5-SQL-Database) |
 | 6 | Spring Core, Spring Boot & REST: Layered Student API (`GET`/`POST`/`PUT`/`PATCH`/`DELETE`), `@Valid`, `@ControllerAdvice` & OpenAPI | [Assignment-6-Spring-Boot-REST](./Assignment-6-Spring-Boot-REST) |
 | 7 | Backend Testing & Code Quality: JUnit 5 Boundary Parameterized Tests, Mockito, MockMvc, JaCoCo Coverage & PMD/SpotBugs Scan | [Assignment-7-Backend-Testing-Quality](./Assignment-7-Backend-Testing-Quality) |
+| 8 | Backend Testing & Code Quality: JUnit 5 Boundary Parameterized Tests (`0, 49, 50, 74, 75, 100`), Mockito, MockMvc, JaCoCo Coverage & PMD/SpotBugs Scan | [Assignment-8-Backend-Testing-Quality](./Assignment-8-Backend-Testing-Quality) |

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pmd-cpd xmlns="https://pmd-code.org/schema/cpd-report"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         pmdVersion="7.3.0"
+         timestamp="2026-12-28T09:29:27.303122+05:30"
+         version="1.0.0"
+         xsi:schemaLocation="https://pmd-code.org/schema/cpd-report https://pmd.github.io/schema/cpd-report_1_0_0.xsd">
+   <file path="D:\projects\HCL-ASSIGNMENTS\Assignment-8-Backend-Testing-Quality\src\main\java\com\hcl\assignment8\BackendTestingQualityApplication.java"
+         totalNumberOfTokens="546"/>
+   <file path="D:\projects\HCL-ASSIGNMENTS\Assignment-8-Backend-Testing-Quality\src\main\java\com\hcl\assignment8\controller\StudentController.java"
+         totalNumberOfTokens="251"/>
+   <file path="D:\projects\HCL-ASSIGNMENTS\Assignment-8-Backend-Testing-Quality\src\main\java\com\hcl\assignment8\dto\CreateStudentRequest.java"
+         totalNumberOfTokens="98"/>
+   <file path="D:\projects\HCL-ASSIGNMENTS\Assignment-8-Backend-Testing-Quality\src\main\java\com\hcl\assignment8\dto\StudentResponse.java"
+         totalNumberOfTokens="74"/>
+   <file path="D:\projects\HCL-ASSIGNMENTS\Assignment-8-Backend-Testing-Quality\src\main\java\com\hcl\assignment8\dto\UpdateMarksRequest.java"
+         totalNumberOfTokens="31"/>
+   <file path="D:\projects\HCL-ASSIGNMENTS\Assignment-8-Backend-Testing-Quality\src\main\java\com\hcl\assignment8\entity\Student.java"
+         totalNumberOfTokens="295"/>
+   <file path="D:\projects\HCL-ASSIGNMENTS\Assignment-8-Backend-Testing-Quality\src\main\java\com\hcl\assignment8\exception\DuplicateEmailException.java"
+         totalNumberOfTokens="23"/>
+   <file path="D:\projects\HCL-ASSIGNMENTS\Assignment-8-Backend-Testing-Quality\src\main\java\com\hcl\assignment8\exception\GlobalExceptionHandler.java"
+         totalNumberOfTokens="336"/>
+   <file path="D:\projects\HCL-ASSIGNMENTS\Assignment-8-Backend-Testing-Quality\src\main\java\com\hcl\assignment8\exception\StudentNotFoundException.java"
+         totalNumberOfTokens="21"/>
+   <file path="D:\projects\HCL-ASSIGNMENTS\Assignment-8-Backend-Testing-Quality\src\main\java\com\hcl\assignment8\repository\StudentRepository.java"
+         totalNumberOfTokens="27"/>
+   <file path="D:\projects\HCL-ASSIGNMENTS\Assignment-8-Backend-Testing-Quality\src\main\java\com\hcl\assignment8\service\GradeCalculator.java"
+         totalNumberOfTokens="302"/>
+   <file path="D:\projects\HCL-ASSIGNMENTS\Assignment-8-Backend-Testing-Quality\src\main\java\com\hcl\assignment8\service\StudentService.java"
+         totalNumberOfTokens="378"/>
+</pmd-cpd>

@@ -1,0 +1,57 @@
+﻿PS> java -jar target/backend-testing-quality-1.0.0.jar
+====================================================================================
+  ASSIGNMENT 8: BACKEND TESTING, BOUNDARY GRADING, MOCKITO, MOCKMVC & CODE QUALITY
+====================================================================================
+
+=== 1. Boundary Marks Grade Evaluation (0, 49, 50, 74, 75, 100) ===
+  Marks=  0 -> Grade=F  | GPA= 0.0 | Passed=false | Distinction=false
+  Marks= 49 -> Grade=F  | GPA= 0.0 | Passed=false | Distinction=false
+  Marks= 50 -> Grade=C  | GPA= 6.0 | Passed=true  | Distinction=false
+  Marks= 74 -> Grade=B  | GPA= 7.5 | Passed=true  | Distinction=false
+  Marks= 75 -> Grade=A  | GPA= 9.0 | Passed=true  | Distinction=true
+  Marks=100 -> Grade=A+ | GPA=10.0 | Passed=true  | Distinction=true
+
+=== 2. POST /api/v1/students (201 Created + Location + Grade Calculation) ===
+  Status: 201 CREATED | Location: http://localhost:53891/api/v1/students/1
+  Body  : StudentResponse[id=1, name=Aarav Sharma, email=aarav@hcl.edu, department=CSE, marks=74, grade=B]
+
+=== 3. PATCH /api/v1/students/1/marks (Boundary 74 -> 75 Recalculation) ===
+  Updated: StudentResponse[id=1, name=Aarav Sharma, email=aarav@hcl.edu, department=CSE, marks=75, grade=A]
+
+=== 4. Validation Error (400 ProblemDetail) ===
+  400
+  {
+    "type" : "about:blank",
+    "title" : "Validation Failed",
+    "status" : 400,
+    "detail" : "Validation failed",
+    "instance" : "/api/v1/students",
+    "errors" : [ {
+      "rejectedValue" : "X",
+      "field" : "department",
+      "message" : "Department must be between 2 and 40 characters"
+    }, {
+      "rejectedValue" : "bad-email",
+      "field" : "email",
+      "message" : "Email must be valid"
+    }, {
+      "rejectedValue" : "105",
+      "field" : "marks",
+      "message" : "Marks must be <= 100"
+    }, {
+      "rejectedValue" : "",
+      "field" : "name",
+      "message" : "Name must not be blank"
+    }, {
+      "rejectedValue" : "",
+      "field" : "name",
+      "message" : "Name must be between 2 and 100 characters"
+    } ]
+  }
+
+====================================================================================
+  LIVE API VERIFICATION COMPLETED
+====================================================================================
+PS> mvn verify (JUnit 5 + JaCoCo + PMD + SpotBugs)
+[INFO] Tests run: 23, Failures: 0, Errors: 0, Skipped: 0 (GradeCalculatorTest: 15, StudentServiceMockitoTest: 5, StudentControllerMockMvcTest: 3)
+[INFO] BUILD SUCCESS | JaCoCo 97.1% Domain+Web Coverage | 0 PMD/CPD | 0 High SpotBugs

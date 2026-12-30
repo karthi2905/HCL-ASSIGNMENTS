@@ -1,0 +1,30 @@
+﻿====================================================================
+ ASSIGNMENT 9: SOLID PRINCIPLES AND DESIGN PATTERNS
+====================================================================
+
+=== 1. BEFORE Refactoring (SRP Violation) ===
+[BEFORE][DB] Inserted row into users table: Aarav Sharma|aarav@hcl.edu|HASHED(10)
+[BEFORE][SMTP] To: aarav@hcl.edu | Subject: Welcome! | Body: Hello Aarav Sharma, account created.
+Legacy DB user count: 1
+
+=== 2. AFTER Refactoring (SRP + Constructor Injection) ===
+[AFTER][DB] Saved user: Karthikeyan R <karthikeyan.r@hcl.edu>
+[AFTER][EMAIL] To: karthikeyan.r@hcl.edu | Subject: Welcome to HCL Student Portal | Body: Hello Karthikeyan R, your account has been created.
+Registered: Karthikeyan R | Email: karthikeyan.r@hcl.edu | Hash: 4efc6baf06791b68 | Repo count: 1
+Validation blocked invalid input: Name must be at least 2 characters.
+
+=== 3. Strategy Pattern (Interchangeable Discount Algorithms) ===
+Base: INR 100,000.00 | Strategy: Regular (0% off)         | Final: INR 100,000.00
+Base: INR 100,000.00 | Strategy: EarlyBird (10% off)      | Final: INR 90,000.00
+Base: INR 100,000.00 | Strategy: Scholarship (25% off)    | Final: INR 75,000.00
+
+=== 4. Factory, Adapter, Repository & Builder Demos ===
+[FACTORY] tier=SCHOLARSHIP -> Scholarship (25% off) | Fee=INR 75,000.00
+[AFTER][DB] Saved user: Divya Nair <divya.nair@hcl.edu>
+[ADAPTER][LEGACY SMTP] recipient=divya.nair@hcl.edu | header=Welcome to HCL Student Portal | payload=Hello Divya Nair, your account has been created.
+[BUILDER] EnrollmentReport[student=Karthikeyan R, dept=CSE, sem=6, fee=INR 75000.00, courses=[SOLID Design, Web Technologies, Database Systems], note=Merit Scholarship Applied (25%)]
+[REPOSITORY] Total persisted users in InMemoryUserRepository: 2
+
+====================================================================
+ ASSIGNMENT 9 DEMO COMPLETED SUCCESSFULLY
+====================================================================
